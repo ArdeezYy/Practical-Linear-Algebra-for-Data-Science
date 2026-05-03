@@ -1,0 +1,17 @@
+numpy
+matplotlib
+matplotlib-inline
+scipy
+plotly
+scikit-image
+pandas
+openpyxl
+sympy
+statsmodels
+seaborn
+scikit-learn
+pillow
+requests
+nbformat
+nbclient
+jupyter
